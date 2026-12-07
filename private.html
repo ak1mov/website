@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Конфиденциально — Никита Дьяконов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .private {
+      min-height: calc(100vh - 150px);
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 120px 40px 80px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .private .badge {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 8px 18px;
+      border: 1px solid var(--white);
+      font-size: 13px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 32px;
+    }
+
+    .private h1 {
+      font-size: clamp(40px, 8vw, 96px);
+      margin-bottom: 32px;
+    }
+
+    .private .lead {
+      max-width: 560px;
+    }
+
+    @media (max-width: 800px) {
+      .private {
+        padding: 80px 20px 56px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">N.D.</a>
+    <nav class="nav">
+      <a href="index.html#about">Обо мне</a>
+      <a href="index.html#skills">Навыки</a>
+      <a href="index.html#projects">Проекты</a>
+      <a href="index.html#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main class="private">
+    <span class="badge">Доступ закрыт</span>
+    <h1>Личная информация<br>конфиденциальна</h1>
+    <p class="lead">
+      Эта информация не предназначена для публичного доступа.
+      Если вам нужны дополнительные сведения, свяжитесь со мной напрямую.
+    </p>
+    <a href="index.html" class="button">← Вернуться на главную</a>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Никита Дьяконов</p>
+    <a href="index.html">На главную ↑</a>
+  </footer>
+
+</body>
+</html>
